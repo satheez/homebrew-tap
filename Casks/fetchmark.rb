@@ -1,6 +1,6 @@
 cask "fetchmark" do
   version "0.1.0"
-  sha256 "10ef922321c7c17bfd7e5c33a4b8c29a83fb83785d9ddcd5531bad57fd0a97cc"
+  sha256 "359dd12cb47268050aaf6ec6c80700fe062b9b4a0b19178f1d0b066635ed7bc1"
 
   url "https://github.com/satheez/fetchmark/releases/download/v#{version}/Fetchmark-#{version}-mac.zip"
   name "Fetchmark"
