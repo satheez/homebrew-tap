@@ -4,6 +4,7 @@ Homebrew casks for my free, open-source Mac apps.
 
 | App | What it does | Install |
 | --- | --- | --- |
+| [Fetchmark](https://github.com/satheez/fetchmark) | Save videos and audio from YouTube and other sites | `brew install --cask satheez/tap/fetchmark` |
 | [Idlemark](https://github.com/satheez/idlemark) | See what is using your Mac's memory and storage, and get it back | `brew install --cask satheez/tap/idlemark` |
 | [Kuralmark](https://github.com/satheez/kuralmark) | Hear Tamil text read aloud, and save it as MP3 or WAV | `brew install --cask satheez/tap/kuralmark` |
 | [Leafmark](https://github.com/satheez/leafmark) | Markdown viewer and editor with diagrams and maths | `brew install --cask satheez/tap/leafmark` |
