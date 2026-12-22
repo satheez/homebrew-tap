@@ -1,6 +1,6 @@
 cask "leafmark" do
-  version "1.0.0"
-  sha256 "c1f0a727c8c280c3342c9845e6b7681b960830c9c5dcfe0be3c2c9f3030af905"
+  version "1.0.1"
+  sha256 "edcc913090ab849f9ae5c23288aa1acd166895b9cb17f0005bf391afc94a6c4a"
 
   url "https://github.com/satheez/leafmark/releases/download/v#{version}/Leafmark-#{version}-mac.zip"
   name "Leafmark"
