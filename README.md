@@ -24,5 +24,7 @@ macOS asks you to confirm: open **System Settings > Privacy & Security** and cli
 Solmark and Viralmark need one more step after that: open the app and press the install button on
 its **Set Up** page.
 
-To update an app: `brew upgrade --cask <name>`, for example `brew upgrade --cask pdfmark`.
+Every cask follows its app's latest release on GitHub: the tap checks for new releases every few
+hours and updates itself, so `brew update && brew upgrade --cask <name>` always gets the newest version,
+for example `brew upgrade --cask pdfmark`.
 To remove it: `brew uninstall --cask <name>`.

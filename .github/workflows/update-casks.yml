@@ -1,0 +1,43 @@
+name: Update casks
+
+# Keeps every cask on its app's latest published release: every three hours,
+# and on demand from the Actions tab.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-casks
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Point casks at the latest releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_casks.py | tee "$RUNNER_TEMP/summary.txt"
+
+      - name: Check the casks still parse
+        run: for cask in Casks/*.rb; do ruby -c "$cask" > /dev/null || exit 1; done
+
+      - name: Commit any updates
+        run: |
+          if git diff --quiet -- Casks; then
+            echo "Every cask is already on its latest release."
+            exit 0
+          fi
+          updated=$(grep -- '->' "$RUNNER_TEMP/summary.txt" | sed 's/: / /' | paste -sd ',' - | sed 's/,/, /g')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add Casks
+          git commit -m "Update casks: $updated"
+          git push
