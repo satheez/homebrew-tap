@@ -1,6 +1,6 @@
 cask "kuralmark" do
-  version "0.1.0"
-  sha256 "26050324fcd159b8c02c8e413fb1d15a327213405fcb5c843ad327cd4e7ebf49"
+  version "0.2.0"
+  sha256 "d9e5f0d84cde3860afd8534bfca93e14331aeca549599254386cf9defc491749"
 
   url "https://github.com/satheez/kuralmark/releases/download/v#{version}/Kuralmark-#{version}-mac.zip"
   name "Kuralmark"
