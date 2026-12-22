@@ -12,6 +12,7 @@ Homebrew casks for my free, open-source Mac apps.
 | [Pdfmark](https://github.com/satheez/pdfmark) | Every PDF tool. Free. Offline. No uploads. | `brew install --cask satheez/tap/pdfmark` |
 | [Pixmark](https://github.com/satheez/pixmark) | Screenshots with arrows, text, blur and numbered steps | `brew install --cask satheez/tap/pixmark` |
 | [Reelmark](https://github.com/satheez/reelmark) | Free, simple screen recorder (macOS 26 or later) | `brew install --cask satheez/tap/reelmark` |
+| [Sangamark](https://github.com/satheez/sangamark) | Write Markdown documents with your team, on your own server | `brew install --cask satheez/tap/sangamark` |
 | [Slimmark](https://github.com/satheez/slimmark) | Make images smaller, offline | `brew install --cask satheez/tap/slimmark` |
 | [Solmark](https://github.com/satheez/solmark) | Tamil spell check for every Mac app | `brew install --cask satheez/tap/solmark` |
 | [Viralmark](https://github.com/satheez/viralmark) | Word suggestions and autocorrect in English and Tamil | `brew install --cask satheez/tap/viralmark` |
