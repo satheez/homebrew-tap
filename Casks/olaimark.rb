@@ -1,6 +1,6 @@
 cask "olaimark" do
-  version "3.4.0"
-  sha256 "75d836c16e926e8f7c50693c090dcf1e8beee2ea4e2f53499ebb70a04d7be00e"
+  version "3.5.0"
+  sha256 "ffd1952adcd66b4933d837259e90343155e92340a8a1fdda6894ce76ac1ea61e"
 
   url "https://github.com/satheez/olaimark/releases/download/v#{version}/Olaimark-#{version}.zip"
   name "Olaimark"
