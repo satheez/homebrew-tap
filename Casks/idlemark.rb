@@ -1,6 +1,6 @@
 cask "idlemark" do
-  version "1.1.1"
-  sha256 "13fb4bc584ce6c977e8a8a23db3f0ba67d89771ca6b55687f4ad69506cde58f3"
+  version "2.0.0"
+  sha256 "ad5e6211aa643863332e48c0839484a585c0ff31419561e31b3f55f733c64a42"
 
   url "https://github.com/satheez/idlemark/releases/download/v#{version}/Idlemark-#{version}-mac.zip"
   name "Idlemark"
