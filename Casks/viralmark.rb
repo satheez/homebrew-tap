@@ -5,7 +5,7 @@ cask "viralmark" do
   url "https://github.com/satheez/viralmark/releases/download/v#{version}/Viralmark-#{version}-mac.zip"
   name "Viralmark"
   desc "Word suggestions and autocorrect for English and Tamil typing"
-  homepage "https://github.com/satheez/viralmark"
+  homepage "https://satheez.dev/apps/viralmark/"
 
   livecheck do
     url :url

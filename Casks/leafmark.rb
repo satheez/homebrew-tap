@@ -5,7 +5,7 @@ cask "leafmark" do
   url "https://github.com/satheez/leafmark/releases/download/v#{version}/Leafmark-#{version}-mac.zip"
   name "Leafmark"
   desc "Markdown viewer and editor with diagrams and maths"
-  homepage "https://github.com/satheez/leafmark"
+  homepage "https://satheez.dev/apps/leafmark/"
 
   livecheck do
     url :url

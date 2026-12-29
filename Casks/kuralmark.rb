@@ -5,7 +5,7 @@ cask "kuralmark" do
   url "https://github.com/satheez/kuralmark/releases/download/v#{version}/Kuralmark-#{version}-mac.zip"
   name "Kuralmark"
   desc "Reads Tamil text aloud offline and saves it as MP3 or WAV"
-  homepage "https://github.com/satheez/kuralmark"
+  homepage "https://satheez.dev/apps/kuralmark/"
 
   livecheck do
     url :url

@@ -5,7 +5,7 @@ cask "reelmark" do
   url "https://github.com/satheez/reelmark/releases/download/v#{version}/Reelmark-#{version}-mac.zip"
   name "Reelmark"
   desc "Screen recorder for the whole screen, one window or an area"
-  homepage "https://github.com/satheez/reelmark"
+  homepage "https://satheez.dev/apps/reelmark/"
 
   livecheck do
     url :url

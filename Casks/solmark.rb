@@ -5,7 +5,7 @@ cask "solmark" do
   url "https://github.com/satheez/solmark/releases/download/v#{version}/Solmark-#{version}-mac.zip"
   name "Solmark"
   desc "Tamil spell checking for every app that checks spelling"
-  homepage "https://github.com/satheez/solmark"
+  homepage "https://satheez.dev/apps/solmark/"
 
   livecheck do
     url :url

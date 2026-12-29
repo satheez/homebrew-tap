@@ -5,7 +5,7 @@ cask "fetchmark" do
   url "https://github.com/satheez/fetchmark/releases/download/v#{version}/Fetchmark-#{version}-mac.zip"
   name "Fetchmark"
   desc "Saves videos and audio from YouTube and other sites"
-  homepage "https://github.com/satheez/fetchmark"
+  homepage "https://satheez.dev/apps/fetchmark/"
 
   livecheck do
     url :url
