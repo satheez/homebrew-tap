@@ -5,7 +5,7 @@ cask "sangamark" do
   url "https://github.com/satheez/sangamark/releases/download/v#{version}/Sangamark_#{version}_universal.dmg"
   name "Sangamark"
   desc "Write Markdown documents with your team, on your own server"
-  homepage "https://github.com/satheez/sangamark"
+  homepage "https://satheez.dev/apps/sangamark/"
 
   livecheck do
     url :url

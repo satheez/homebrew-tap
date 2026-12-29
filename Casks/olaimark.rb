@@ -5,7 +5,7 @@ cask "olaimark" do
   url "https://github.com/satheez/olaimark/releases/download/v#{version}/Olaimark-#{version}.zip"
   name "Olaimark"
   desc "Encrypted notes in English and Tamil, kept in a folder you sync"
-  homepage "https://github.com/satheez/olaimark"
+  homepage "https://satheez.dev/apps/olaimark/"
 
   livecheck do
     url :url

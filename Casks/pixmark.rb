@@ -5,7 +5,7 @@ cask "pixmark" do
   url "https://github.com/satheez/pixmark/releases/download/v#{version}/Pixmark-#{version}-mac.zip"
   name "Pixmark"
   desc "Screenshot tool with arrows, text, blur and numbered steps"
-  homepage "https://github.com/satheez/pixmark"
+  homepage "https://satheez.dev/apps/pixmark/"
 
   livecheck do
     url :url

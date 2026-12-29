@@ -5,7 +5,7 @@ cask "pdfmark" do
   url "https://github.com/satheez/pdfmark/releases/download/v#{version}/Pdfmark-#{version}-mac.zip"
   name "Pdfmark"
   desc "Free, offline PDF toolkit: merge, split, compress, sign, fill and more"
-  homepage "https://github.com/satheez/pdfmark"
+  homepage "https://satheez.dev/apps/pdfmark/"
 
   livecheck do
     url :url

@@ -5,7 +5,7 @@ cask "slimmark" do
   url "https://github.com/satheez/slimmark/releases/download/v#{version}/Slimmark-#{version}-mac.zip"
   name "Slimmark"
   desc "Offline image compressor for JPEG, PNG, WebP and AVIF"
-  homepage "https://github.com/satheez/slimmark"
+  homepage "https://satheez.dev/apps/slimmark/"
 
   livecheck do
     url :url

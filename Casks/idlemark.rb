@@ -5,7 +5,7 @@ cask "idlemark" do
   url "https://github.com/satheez/idlemark/releases/download/v#{version}/Idlemark-#{version}-mac.zip"
   name "Idlemark"
   desc "Shows what uses memory and storage, and clears caches safely"
-  homepage "https://github.com/satheez/idlemark"
+  homepage "https://satheez.dev/apps/idlemark/"
 
   livecheck do
     url :url
